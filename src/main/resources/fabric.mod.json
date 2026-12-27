@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "multidyna",
+  "version": "${version}",
+  "name": "MultiDyna",
+  "description": "Lets every Pokémon on your team Dynamax or Gigantamax in the same battle instead of just one, including two in the same turn of a double battle. Addon for Cobblemon + Mega Showdown.",
+  "authors": ["FishyuMC"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/multidyna/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["io.github.fishyumc.multidyna.MultiDyna"],
+    "client": ["io.github.fishyumc.multidyna.client.MultiDynaClient"]
+  },
+  "mixins": ["multidyna.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cobblemon": ">=1.8.0",
+    "mega_showdown": "*"
+  }
+}
